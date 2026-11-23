@@ -1,0 +1,6152 @@
+{
+ "slug": "huilo-huilo-trail-2026",
+ "name": "Columbia Trail Challenge Huilo Huilo 2026",
+ "date": "2026-11-21",
+ "location": "Reserva Biológica Huilo Huilo, Neltume, Región de Los Ríos, Chile",
+ "courses": [
+  {
+   "id": "60K",
+   "label": "60K Huilo Huilo (56.5 km)",
+   "discipline": "Long Trail",
+   "km": 56.5,
+   "dPlus": 2400,
+   "dMinus": 2400,
+   "terrain": 3,
+   "climate": 3,
+   "altitude": 600,
+   "nightHours": 0,
+   "pointsEnabled": true
+  },
+  {
+   "id": "45K",
+   "label": "45K Huilo Huilo (45.1 km)",
+   "discipline": "Short Trail",
+   "km": 45.1,
+   "dPlus": 1645,
+   "dMinus": 1645,
+   "terrain": 3,
+   "climate": 3,
+   "altitude": 600,
+   "nightHours": 0,
+   "pointsEnabled": true
+  },
+  {
+   "id": "20K Volcanes",
+   "label": "20K Volcanes (22 km)",
+   "discipline": "Classic Trail",
+   "km": 22,
+   "dPlus": 750,
+   "dMinus": 750,
+   "terrain": 3,
+   "climate": 3,
+   "altitude": 600,
+   "nightHours": 0,
+   "pointsEnabled": true
+  },
+  {
+   "id": "20K Bosque",
+   "label": "20K Bosque (18.5 km)",
+   "discipline": "Classic Trail",
+   "km": 18.5,
+   "dPlus": 875,
+   "dMinus": 875,
+   "terrain": 3,
+   "climate": 3,
+   "altitude": 600,
+   "nightHours": 0,
+   "pointsEnabled": true
+  },
+  {
+   "id": "10K Rio Fuy",
+   "label": "10K Río Fuy (9.5 km)",
+   "discipline": "Classic Trail",
+   "km": 9.5,
+   "dPlus": 270,
+   "dMinus": 270,
+   "terrain": 3,
+   "climate": 3,
+   "altitude": 600,
+   "nightHours": 0,
+   "pointsEnabled": true
+  },
+  {
+   "id": "6K",
+   "label": "6K Experience (6.3 km)",
+   "discipline": "Classic Trail",
+   "km": 6.3,
+   "dPlus": 220,
+   "dMinus": 220,
+   "terrain": 3,
+   "climate": 3,
+   "altitude": 600,
+   "nightHours": 0,
+   "pointsEnabled": true
+  }
+ ],
+ "results": [
+  {
+   "course": "60K",
+   "name": "Javier Dinamarca",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M GRL 60K",
+   "time": "06:46:40"
+  },
+  {
+   "course": "60K",
+   "name": "Axel Flores",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M GRL 60K",
+   "time": "07:07:37"
+  },
+  {
+   "course": "60K",
+   "name": "Angel Henriquez Rojas",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M GRL 60K",
+   "time": "07:08:05"
+  },
+  {
+   "course": "60K",
+   "name": "Adrian Muñoz",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "07:35:54"
+  },
+  {
+   "course": "60K",
+   "name": "Jorge Seborga",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "07:36:20"
+  },
+  {
+   "course": "60K",
+   "name": "José Manuel Moreno Morales",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "07:38:59"
+  },
+  {
+   "course": "60K",
+   "name": "Osvaldo Lopez Silva",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "07:42:31"
+  },
+  {
+   "course": "60K",
+   "name": "Christopher Cornelius",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "07:43:07"
+  },
+  {
+   "course": "60K",
+   "name": "Oscar Guerrero Ojeda",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "07:48:42"
+  },
+  {
+   "course": "60K",
+   "name": "Pepa Canales",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F GRL 60K",
+   "time": "07:50:31"
+  },
+  {
+   "course": "60K",
+   "name": "Graciela Clavijo",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F GRL 60K",
+   "time": "07:57:47"
+  },
+  {
+   "course": "60K",
+   "name": "Cristian David Crespo",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "08:14:12"
+  },
+  {
+   "course": "60K",
+   "name": "Javiera Kalajzic Salamanca",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F GRL 60K",
+   "time": "08:14:20"
+  },
+  {
+   "course": "60K",
+   "name": "Victor Salazar",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "08:14:43"
+  },
+  {
+   "course": "60K",
+   "name": "Pablo Andrés Henríquez Gamboa",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "08:21:50"
+  },
+  {
+   "course": "60K",
+   "name": "Facundo Martin Zeballos",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "08:28:34"
+  },
+  {
+   "course": "60K",
+   "name": "Francisco Andrade Cartagena",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "08:30:48"
+  },
+  {
+   "course": "60K",
+   "name": "Daniel Benitez",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "08:34:13"
+  },
+  {
+   "course": "60K",
+   "name": "Alfonso Bravo Andrade",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "08:55:18"
+  },
+  {
+   "course": "60K",
+   "name": "Nicolas Perez Sanhueza",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "09:01:27"
+  },
+  {
+   "course": "60K",
+   "name": "Cristian Sotomayor",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "09:04:56"
+  },
+  {
+   "course": "60K",
+   "name": "Benjamin Lira",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "09:07:13"
+  },
+  {
+   "course": "60K",
+   "name": "Christian White Kemp",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "09:11:39"
+  },
+  {
+   "course": "60K",
+   "name": "Nicole Lucienne Ide Clavien",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "09:18:16"
+  },
+  {
+   "course": "60K",
+   "name": "Isaías Sánchez",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "09:30:20"
+  },
+  {
+   "course": "60K",
+   "name": "Fabian Andres Saavedra",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "09:42:17"
+  },
+  {
+   "course": "60K",
+   "name": "Lucas Alejandro Gomez",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "09:46:28"
+  },
+  {
+   "course": "60K",
+   "name": "Juan Cruz Montenegro",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "09:46:29"
+  },
+  {
+   "course": "60K",
+   "name": "Vladyslav Shvets",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "09:56:05"
+  },
+  {
+   "course": "60K",
+   "name": "Mario Martínez Weber",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "09:57:11"
+  },
+  {
+   "course": "60K",
+   "name": "Fernando España Triviño",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "10:00:18"
+  },
+  {
+   "course": "45K",
+   "name": "Carlos Andrés Triviño Navarrete",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M GRL 45K",
+   "time": "05:29:03"
+  },
+  {
+   "course": "45K",
+   "name": "Jose Pablo Gacitua Ramirez",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M GRL 45K",
+   "time": "05:29:17"
+  },
+  {
+   "course": "45K",
+   "name": "Cristian Ochoa Aranguiz",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M GRL 45K",
+   "time": "05:46:49"
+  },
+  {
+   "course": "45K",
+   "name": "Diego Sanchez",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "05:49:01"
+  },
+  {
+   "course": "45K",
+   "name": "Mauricio Bravo Gutiérrez",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "05:55:50"
+  },
+  {
+   "course": "45K",
+   "name": "Laura Irigo",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F GRL 45K",
+   "time": "05:56:56"
+  },
+  {
+   "course": "45K",
+   "name": "Marcelo Sánchez Núñez",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "06:01:21"
+  },
+  {
+   "course": "45K",
+   "name": "Cristóbal Gálmez",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "06:01:41"
+  },
+  {
+   "course": "45K",
+   "name": "Maribel Cares Saldivia",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F GRL 45K",
+   "time": "06:02:12"
+  },
+  {
+   "course": "45K",
+   "name": "Victor Muñoz",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "06:12:20"
+  },
+  {
+   "course": "45K",
+   "name": "Catalina Cerda",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F GRL 45K",
+   "time": "06:12:47"
+  },
+  {
+   "course": "45K",
+   "name": "Ricardo Conde",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "06:15:01"
+  },
+  {
+   "course": "45K",
+   "name": "Juan Jose Grez",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "06:19:34"
+  },
+  {
+   "course": "45K",
+   "name": "Jose Miguel Alfaro Corail",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "06:20:14"
+  },
+  {
+   "course": "45K",
+   "name": "Gustavo Escobar Vargas",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "06:28:00"
+  },
+  {
+   "course": "45K",
+   "name": "Cristina Vallejos Fulle",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "06:33:12"
+  },
+  {
+   "course": "45K",
+   "name": "Pablo Cirillo",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "06:36:31"
+  },
+  {
+   "course": "45K",
+   "name": "Sebastian Wilde Rodriguez",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "06:38:27"
+  },
+  {
+   "course": "45K",
+   "name": "Jaime Andres Alamos Ratto",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "06:51:18"
+  },
+  {
+   "course": "45K",
+   "name": "Thomas De Munck",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "06:57:31"
+  },
+  {
+   "course": "45K",
+   "name": "Manuel Riveros",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "07:06:20"
+  },
+  {
+   "course": "45K",
+   "name": "Daniel Hernández Jara",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "07:09:07"
+  },
+  {
+   "course": "45K",
+   "name": "Ana Helena Coutinho Ribas Ferreira",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "07:09:17"
+  },
+  {
+   "course": "45K",
+   "name": "Carlos Eduardo Araujo Do Carmo",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "07:09:17"
+  },
+  {
+   "course": "45K",
+   "name": "Génesis Arancibia Uribe",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "07:13:30"
+  },
+  {
+   "course": "45K",
+   "name": "Pablo Delgado Laguna",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "07:13:31"
+  },
+  {
+   "course": "45K",
+   "name": "Felipe Andres Pimentel Beltran",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "07:17:00"
+  },
+  {
+   "course": "45K",
+   "name": "Pedro Casale Illanes",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "07:18:34"
+  },
+  {
+   "course": "45K",
+   "name": "Veronica Garrido",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "07:20:30"
+  },
+  {
+   "course": "45K",
+   "name": "Naomi Osses",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "07:21:18"
+  },
+  {
+   "course": "45K",
+   "name": "Karen Rehbein Rehbein",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "07:31:10"
+  },
+  {
+   "course": "45K",
+   "name": "Felipe Herrera",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "07:32:12"
+  },
+  {
+   "course": "45K",
+   "name": "Camila Victoria",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "07:39:46"
+  },
+  {
+   "course": "45K",
+   "name": "Cristian Zapata",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "07:44:22"
+  },
+  {
+   "course": "45K",
+   "name": "Mario Gonzalez Lisboa",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "07:44:39"
+  },
+  {
+   "course": "45K",
+   "name": "Fabian Alejandro Noriega Castro",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "07:55:16"
+  },
+  {
+   "course": "45K",
+   "name": "Argenis Soto Sanchez",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "07:56:31"
+  },
+  {
+   "course": "45K",
+   "name": "Alvaro Bolivar Caceres",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "07:59:06"
+  },
+  {
+   "course": "45K",
+   "name": "Gaspar Calderon Del Solar",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "07:59:07"
+  },
+  {
+   "course": "45K",
+   "name": "Felipe Andrés Elgueta Fehlandt",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "08:05:26"
+  },
+  {
+   "course": "45K",
+   "name": "Julio Brito Diaz",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "08:06:05"
+  },
+  {
+   "course": "45K",
+   "name": "Luis Cerrada",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "08:09:46"
+  },
+  {
+   "course": "45K",
+   "name": "Santiago Cabezas",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "08:19:08"
+  },
+  {
+   "course": "45K",
+   "name": "Matías Rigoni",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "08:19:42"
+  },
+  {
+   "course": "45K",
+   "name": "Sthefany Belen Cifuentes",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "08:20:40"
+  },
+  {
+   "course": "45K",
+   "name": "Jaime Quiñones",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "08:24:06"
+  },
+  {
+   "course": "45K",
+   "name": "Guillermo Andres Pessino Rodriguez",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "08:27:04"
+  },
+  {
+   "course": "45K",
+   "name": "Gabriela Cea",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "08:31:47"
+  },
+  {
+   "course": "45K",
+   "name": "Pablo Rodriguez Lopez",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "08:37:39"
+  },
+  {
+   "course": "45K",
+   "name": "Jorge Binder",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "08:42:13"
+  },
+  {
+   "course": "45K",
+   "name": "Mariela Blanc",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "08:43:13"
+  },
+  {
+   "course": "45K",
+   "name": "Gabriela Sanchez Rivas",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "08:47:07"
+  },
+  {
+   "course": "45K",
+   "name": "Nicole Lara",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "09:13:07"
+  },
+  {
+   "course": "45K",
+   "name": "Paul Sanchez",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "09:13:08"
+  },
+  {
+   "course": "45K",
+   "name": "Francisco Troncoso",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "09:25:07"
+  },
+  {
+   "course": "45K",
+   "name": "Carolina Pizarro Figueroa",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "09:28:12"
+  },
+  {
+   "course": "45K",
+   "name": "Paula Andrea Dudesek",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "09:49:47"
+  },
+  {
+   "course": "45K",
+   "name": "Pablo Antonio Anglat Gioia",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "09:53:21"
+  },
+  {
+   "course": "45K",
+   "name": "Daniela Vargas Piñeiro",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "09:54:22"
+  },
+  {
+   "course": "45K",
+   "name": "Silvina Ciocale",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "09:57:07"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Carlos Crisóstomo Campos",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M GRL 20K V",
+   "time": "01:58:57"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Carlos Zurita",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M GRL 20K V",
+   "time": "02:02:21"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Florencia Vásquez Sánchez",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F GRL 20K V",
+   "time": "02:05:27"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Jonathan Bernal Fuentealba",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M GRL 20K V",
+   "time": "02:05:39"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Jorge Raul Salinas Veloso",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:07:58"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Héctor Rodrigo Montecinos Cárdenas",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "02:10:20"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Marcela Antonia Seguel Aburto",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F GRL 20K V",
+   "time": "02:11:24"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Martin De Iruarrizaga Baranda",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:11:33"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Felipe Mansilla Mancini",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "02:14:23"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Matías Villela Velasco",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:14:54"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Cristopher Barriga Salazar",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "02:23:02"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Karina Alejandra Duque Wilckens",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F GRL 20K V",
+   "time": "02:23:16"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Matías Ignacio Ampuero Teiguel",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:23:54"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Manuel Ahumada Huincales",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:24:56"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Carlos Honores",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "02:28:40"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Andres Olivares",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:29:18"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Andres Alamos",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:31:38"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Mateo López Pérez",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "02:32:25"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Pedro Jimenez",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "02:33:31"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Benjamin Sims Nogueira",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:33:32"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Brian Escobar",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "02:35:28"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Jaime Cartes",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "02:36:35"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Leonardo Melo",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "02:37:25"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Pedro Roa",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "02:38:19"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Sebastian Yavar Hojas",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:38:46"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Daniel Montenegro",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "02:39:52"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "José Antonio Muñoz Reyes",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "02:40:18"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Oscar Muñoz",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 60-69",
+   "time": "02:40:30"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Danilo Vera Pacheco",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:40:53"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Pablo Sánchez Mohor",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:41:00"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Laura Izquierdo",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "02:41:11"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Julio Jara Quezada",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:42:26"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Chris Josseau Rivera",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:42:29"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Bernardita Leon",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "02:43:42"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Nicolás Le Blanc",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:45:23"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Carolina Soto Walker",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "02:46:30"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Maria Cristina Abad",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 60-69",
+   "time": "02:47:09"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Sonia Vera Estetó",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "02:48:26"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Francisca Isidora Gracia Leiva",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "02:49:15"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "José Joaquín Lopez Donoso",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:50:19"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Mauricio González Asencio",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "02:52:14"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Guillermo Rogers",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:52:40"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Guillermo Cepeda Pinto",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:53:10"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Felipe Leppe",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "02:54:38"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Roberto Murphy Rufin",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "02:55:20"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Carolina Urra Saavedra",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "02:56:08"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Camilo Joaquín Bustos Pérez",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "02:56:42"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Joaquín Errázuriz Biancani",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "03:04:46"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Alejandro Javier Busquets",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "03:09:00"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Jaime Perez",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "03:09:07"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Marlys Jessenia Casanova Ponce",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "03:09:10"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Miguel Barria",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "03:10:01"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Carla Malvina Sad",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "03:11:06"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Elizabeth Vaez Pérez",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 60-69",
+   "time": "03:11:08"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Catalina Urra Saavedra",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "03:11:10"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Daniel Marchant",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "03:11:20"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Edison Delgado",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "03:11:34"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Pablo Polo",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "03:11:34"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Agustin Basauri",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "03:11:44"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Tomas Basauri",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "03:11:44"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Josefina Ugarte Leon",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "03:15:24"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Amanda Bascur",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "03:15:50"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Valeria Fernandez",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "03:19:25"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Andrea Chanique",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "03:20:05"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Rodrigo Sotomayor Pino",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "03:24:45"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Marianela Romero Riquelme",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "03:24:45"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Juan Steinkamp",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "03:25:47"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Mauricio Antonio Hernández Parra",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "03:29:25"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Macarena Ruiz",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "03:31:53"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Felipe Sánchez Pizarro",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "03:32:12"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "María Carolina Tonnelier",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "03:32:34"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Rosario Infante",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "03:33:36"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Yessica Labbe",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "03:34:05"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Sebastián Larraín Castellón",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "03:35:02"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "María Dolores Ripamonti",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "03:35:02"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Maria Jose Paredes",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "03:35:34"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Gabriela Roselló",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "03:36:33"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Lucía Palumbo",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "03:36:45"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Diego Taiba",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "03:37:25"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Fernando Olivares Hidalgo",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "03:37:32"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Ignacio Cifuentes Manubens",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "03:38:50"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "María Teresa Salles Sapag",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "03:38:52"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Paula Silva Klein",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "03:39:40"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Antonia Bulnes",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "03:40:28"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Belen Aguerre",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "03:47:14"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Nora Nuria Claleo",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "03:47:15"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Yanira Carrasco",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 60-69",
+   "time": "03:47:26"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Manuela Antilao",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "03:49:35"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Carolina Kunis",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "03:50:01"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Liliana Ester Amaya",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "04:00:56"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Alejandro Espinosa",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "04:04:44"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Marcela Guzman",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "04:04:44"
+  },
+  {
+   "course": "20K Volcanes",
+   "name": "Pía Acuña Cisterna",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "04:25:23"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Kevin Duré",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M GRL 20K",
+   "time": "01:52:59"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Yamil Mualem",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M GRL 20K",
+   "time": "01:53:03"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Dario Mercegue Angel",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M GRL 20K",
+   "time": "01:56:59"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Emilio Boassi",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "02:02:48"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Facundo Walter",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:05:22"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Pablo Ulloa Gaete",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:11:28"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Nicolás Rodríguez Carrasco",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "02:14:59"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Vanesa Ayelen Dinamarca",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F GRL 20K",
+   "time": "02:16:31"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Alberto Rebolledo",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:18:30"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Manuel Segundo Salamanca",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "02:18:49"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Josefa Paz Garay Gonzalez",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F GRL 20K",
+   "time": "02:22:35"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Patricio Fredes Cortez",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:22:38"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Lucas Navarro",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:23:10"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Sergio Marcelo Paneiva",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 60-69",
+   "time": "02:23:54"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Francisco Javier Musalem Esper",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:25:34"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Anabella Betiana Querci",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F GRL 20K",
+   "time": "02:26:39"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Adonis Conejeros",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:27:00"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "José Joaquín Gálvez Pavez",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "02:27:55"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Jose Ackermann",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "02:28:06"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Nicolas Mazzocchi",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "02:28:17"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Mauricio Contreras",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:28:44"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Agustin Monsalve Contreras",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "02:29:39"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Erika Sánchez Zapata",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "02:30:29"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Alexis Gonzalez Riffo",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "02:31:26"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Belfor Jeldres Huerta",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:31:52"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Angel Dario Henao Mesa",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:32:05"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Marisol Montoya Montoya",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "02:32:06"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "José Sepúlveda",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "02:32:22"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Damian Alvarez",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "02:32:28"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Sebastián Briones",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:32:39"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Betsabe Gómez",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "02:33:52"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Juan Jose Mardones",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:34:10"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Jorge Poblete Barrientos",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:34:25"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Ricardo Rojas Lafertte",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:34:33"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Pedro Misael Aranda Pineda",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "02:34:34"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "David Silva",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "02:34:41"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Diego Astroza Urrutia",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:34:56"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Claudia Cortes",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "02:35:07"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Nicolas Pacheco Cruz",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "02:39:50"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Hadisson González Ríos",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:40:02"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Gabriel Soto Délano",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "02:40:29"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Rubén Dario Dinamarca",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "02:40:30"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Felipe Alejandro Valenzuela Toledo",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:41:22"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Gaston Richardson",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:41:30"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Alonso Pinilla Rivas",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "02:41:53"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Oscar Gómez Hernández",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:41:56"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Roberto Rodríguez Pizarro",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:42:11"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Timo Anguita",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "02:43:00"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Sebastián Waldo Robledo Verdugo",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:43:55"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Jerko Stambuk",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "02:44:53"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Nicolas Di Giovanni",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:45:09"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Clara Videla",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "02:45:10"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Juan Matias Fuentealba Gallardo",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:45:15"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Sofia Lara Schlezak",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "02:45:42"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Aldo Eduardo Berisso",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "02:45:42"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Angel Dinamarca",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "02:46:02"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Macarena Aceituno Díaz",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "02:46:06"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Karin Urra",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "02:47:47"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Natalia Lobos",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "02:47:48"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Ignacio Quiroz",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "02:47:52"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Javier Montecinos Villalobos",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "02:49:26"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Federico Hugo Prieto",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "02:50:37"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Alejandro Acosta",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:50:39"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Rodrigo Inostroza Rojas",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:50:41"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Daniel Alejandro Ortega Quintul",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "02:51:05"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "René Reyes Donoso",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:51:14"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Waldo Robledo Rojas",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 60-69",
+   "time": "02:51:34"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Angel Monsalve Fritz",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "02:51:34"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Maria De Los Angeles Cayul",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "02:51:44"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Cristian Quintana Salfate",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:52:02"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Antonia Magdalena Martin Martín",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "02:52:28"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Camila Aljaro Zuñiga",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "02:53:19"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Fernando Sanchez",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "02:53:20"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Ricardo Aparicio Conde",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "02:54:06"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Maria Consuelo Garces Vicuña",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "02:54:16"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Jorge Andres Garces Vicuña",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "02:54:17"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Karina Carcamo Carcamo",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "02:54:28"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Paulo Vera Riquelme",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:54:35"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Camila Rios",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "02:54:50"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Raimundo Penafiel Lancellotti",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:54:51"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Maria Soledad Alessandrini",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "02:55:15"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Eduardo Santiago Papic",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:56:23"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Angel Salamanca",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "02:56:28"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Emilio Alejandro Pando Riquelme",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "02:57:47"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Andrea Salazar",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "02:57:53"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Patrick Michel Meynial",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 60-69",
+   "time": "02:59:17"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Francisca Recule González",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "02:59:20"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Marcelo Fabián Carrillo Aroca",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:59:27"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Tamara Dukes",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "02:59:36"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Ignacio Tapia",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:59:37"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Pablo Andrés Coronel",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "03:01:32"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Garo Konstantinidis",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "03:01:58"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Juan Flores",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "03:02:18"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Diego Pineda Alvarez-santullano",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "03:02:41"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Nicol Bórquez López",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "03:03:20"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Miguel Moreno",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "03:03:25"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Felipe Milla Cortes",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "03:03:28"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Daniela Duran Valdes",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "03:03:31"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Lucia Santos",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "03:03:32"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Yanina Samaha",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "03:03:49"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Paula Zarate Reyes",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "03:04:32"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "José Antonio Poch Weisser",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "03:04:50"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Boris Enrique Cuevas Salazar",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "03:04:58"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Oxiel Lages Farias",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "03:05:05"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Josselyne Cifuentes",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "03:05:10"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Diego Andres Oviedo Hernández",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "03:05:11"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Lorna Morales Colla",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "03:05:18"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Natalia Parra",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "03:05:21"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Galev Saitz Rojas",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "03:05:26"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Gerardo Ramos",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "03:06:14"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Daniel Herrera Carmona",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "03:07:07"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Jean Hernandez Ulloa",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "03:07:12"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Joaquín Rojas Tike",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "03:07:39"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Javier Lopez Carmona",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "03:09:00"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Leonel Martínez Matamala",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "03:09:37"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Stefano Brusoni",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "03:09:41"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "César Merino",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "03:10:14"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Angela Yanet Obreque Orrego",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "03:10:38"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Denisse Dey Sanhueza",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "03:10:46"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Martín Bengoa Trucco",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "03:11:15"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Marisa Vargas",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "03:11:34"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Matias Jose Garces Vicuña",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "03:11:37"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Andres Cortes Moreira",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "03:12:43"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Francisco Javier González Vivero",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "03:13:51"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Matias Cortes Ulloa",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "03:14:04"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Francisco Riquelme",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "03:14:12"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Cecilia Widmer",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "03:14:14"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Nataly Carrasco Galindo",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "03:14:28"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Paola Morales",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "03:14:41"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "María Trinidad Garces Vicuña",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "03:14:58"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Paulina Paz Robledo Verdugo",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "03:15:16"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Martín Lehmann Panizza",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "03:15:48"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Vicente Riumalló Herl",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "03:15:48"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Sebastian Ralph",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "03:16:39"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Gabriela Urrea",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "03:17:44"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Damián Antolin Vigueras",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "03:17:48"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Cristian Yanquez Astorga",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "03:17:57"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Franco Bardi Aboitiz",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "03:18:04"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Alvaro Sainte-marie",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "03:18:47"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Matias Moraga",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "03:19:42"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Paola Flores",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "03:20:25"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Carolina Mariño Valdes",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "03:20:44"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Francisca Kaempffer",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "03:21:30"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Carolina Santos",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "03:22:04"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Ingrid Nogales Franco",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "03:22:44"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Marlis Lund Gundlach",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "03:22:45"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Tomás Seisdedos Ruiseñor",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "03:25:01"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Drusila Rivera Ortiz De Zárate",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "03:25:51"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Agustina Larreguy",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "03:26:00"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Gregorio Guerra",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 60-69",
+   "time": "03:26:17"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Gustavo Tapia",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "03:26:22"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Pamela Higuera",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "03:26:24"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Thelma Mc Loughling",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "03:26:33"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Carolina San Martín Espinoza",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "03:26:34"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Paula Castro Jara",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "03:27:11"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Catalina Patricia Izcue Gana",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "03:27:12"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Alejandro Vera Raimann",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "03:27:35"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Dominique Ilana Wurmann Baden",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "03:29:25"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Miguel Matamala",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "03:29:48"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Jaime Pastenes",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "03:31:21"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Renato Calcagno Soto",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "03:31:38"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Zulma Veronica Callicul",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "03:32:01"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Marilyn Chavez Naiman",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "03:32:21"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Omar Del Carmen Garcia",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 60-69",
+   "time": "03:33:20"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Dannia Fuentes Mellado",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "03:33:42"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Gloria Schopf",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 60-69",
+   "time": "03:36:11"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Jessica Riquelme",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "03:39:08"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Carolina Gonzalez Farias",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "03:39:32"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Juan Antonio Echeverría Schmidt",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "03:39:43"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Marcelo Perez",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "03:39:45"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Josselyne Mansilla",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "03:41:36"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Andrea Rondeau",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "03:41:49"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Germán Grandón Campos",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "03:42:05"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Camila Roldán Vera",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "03:42:46"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Maria De Los Angeles Uribe Delgado",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "03:43:05"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Felipe Palacio",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "03:44:26"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Jorge Herrera",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "03:44:33"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Viviana Fuentealba Alvarez",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "03:44:59"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Juan Fasce Casanueva",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 60-69",
+   "time": "03:46:07"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Jacqueline Cid",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "03:46:21"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Adriana Figueroa Barria",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "03:46:55"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Felipe Sanhueza Lara",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "03:47:07"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Karina Lujan Herrera",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "03:48:13"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Osvaldo Urrutia",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "03:48:18"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Natalia Mercedes Bezier",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "03:49:23"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Cristian Ernesto Muñoz Lopez",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "03:49:57"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Sofia Oryan",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "03:51:04"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Gerardo Rodrigo Peñafiel Diaz",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "03:51:22"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Dulce Maria Vidal",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "03:53:02"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Sofia Riquelme",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "03:54:48"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Pablo Waeger",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "03:54:48"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Yanina Amaro Rivera",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "03:55:24"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Oscar Salazar Figueroa",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "03:55:25"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Paloma Barahona Salinas",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "03:55:52"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Laura Aedo Pineda",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "03:55:56"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Falon Peralta Abarca",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "03:56:01"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Marcelo Aguilar Bailey",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "03:57:41"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Macarena Sandoval",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "03:58:59"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Florencia Belen Tabossi",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "03:59:00"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "José Manuel Arroyo González",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "04:01:36"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Eduardo Andrés Hidalgo Guajardo",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "04:02:06"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Bárbara Rubio Lastra",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "04:02:08"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "María Delfina Garino",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "04:03:14"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Úrsula Valderrama",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "04:03:17"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Carlos Felipe Valderrama Vielma",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "04:03:24"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Paulina Guzman Trujillo",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "04:03:50"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "María Gracia Dalgalarrando",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "04:03:57"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Angela Cruzat Corssen",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "04:04:48"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Soledad Del Río",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 60-69",
+   "time": "04:06:03"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Florencia Iribarne",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "04:06:15"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Carlos Bauer",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "04:06:16"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Roberto Zúñiga",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "04:09:21"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "María Teresa Porzio De La Cerda",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "04:10:06"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Cristian Rivas Dappollonio",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "04:11:41"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Nancy Infante",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "04:12:14"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Claudia Valentina Herrera Passache",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "04:14:36"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Laura María De La Paz Sepúlveda Correa",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "04:19:31"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Ana Carolina Zarate",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "04:26:58"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Lucia Beatriz Torres Castillo",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "04:44:35"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Franco Chiari Ataefe",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "04:52:22"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "Rodrigo Ackermann",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "04:59:51"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "José Juan Bruner Rodríguez",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "05:06:48"
+  },
+  {
+   "course": "20K Bosque",
+   "name": "José Sepúlveda",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "05:20:33"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Angelo Rodolfo Carrillo Morales",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M GRL 10K",
+   "time": "00:47:50"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Martín Nicolas Araya",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M GRL 10K",
+   "time": "00:50:09"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Christian Andre Inostroza Soferrey",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M GRL 10K",
+   "time": "00:50:24"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Rodrigo Navarrete Aravena",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "00:51:53"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "César Diomar Abreu Díaz",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "00:52:15"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Victor Gonzales Ruiz",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "00:55:56"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Sergio Augusto Salgado Vega",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "00:56:57"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Hans Boris Sleman Arenas",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "00:58:52"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Franciska Rodríguez Cordova",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F GRL 10K",
+   "time": "00:59:31"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Juan Ignacio Kuri Toranzo",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "00:59:40"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Federico Gonzalez",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "01:00:08"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Guillermo Alexis Martinez Soto",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "01:00:26"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Nicolas Whiting",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "01:00:30"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Clemente Segovia",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "01:00:32"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Vicente Antonio Elgueta Parada",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "01:00:57"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Boris Moraga",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "01:01:07"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Omar Muñoz",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "01:01:15"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Juan Esteban Venegas Riquelme",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "01:02:00"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Patricio Viñales Mancilla",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "01:02:08"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Loreto Scarlett Matamala Matamala",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F GRL 10K",
+   "time": "01:02:41"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Joaquín Ignacio Riquelme Marín",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "01:03:23"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Juan Manuel Ochoa",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "01:04:45"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Edgardo Felipe Cortes Cortes",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "01:06:19"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Javier Martínez Hernández",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "01:06:52"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Marcelo Andres Franjola Vergara",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "01:07:13"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Felipe Sanhueza Vega",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "01:07:18"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Aisha Rojas",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F GRL 10K",
+   "time": "01:07:24"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Pablo Martinez",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "01:07:46"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Daniela Guarda Patiño",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:07:49"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Juan Carlos Lupica",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "01:07:52"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Gabriela Sambueza",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:07:55"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Jan Strutz",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "01:07:55"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Paola Biava",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "01:08:09"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Belem Fernández Urtubia",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:08:13"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Simón Ramírez",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "01:08:14"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Diego Alejandro Fernández Urtubia",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "01:08:15"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Rosa Saldivia",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:08:27"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Steven Johan Cáceres Ramírez",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "01:08:29"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Marina Del Carmen Perez",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:08:42"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Jocely González",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:08:44"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Alvaro San Martín Sandoval",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "01:08:44"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Jose Miguel Sanhueza Hidalgo",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "01:09:16"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Rubén Salazar",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "01:09:32"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Elenin Krupskaya Mantilla",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:09:39"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Constanza Belén Varela Monje",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:10:05"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Carolina Machuca",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:10:28"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Antonia Nicolle Pinchulaf Galeano",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 14-17",
+   "time": "01:10:41"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Eduardo Parraguez Nieto",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "01:10:46"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Helmuth Alfonso Espinoza Jara",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "01:10:47"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Daniela Santos",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:11:06"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Dany Silva Ordenes",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "01:11:12"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Catalina Rebolledo",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "01:11:36"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Marcelo Torres",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "01:11:40"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Alexis Ramirez",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "01:11:58"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Hector Pinto",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "01:12:56"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Alfonso Tordecilla Reyes",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "01:13:25"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Pedro Mucura Morey",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "01:13:31"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Cristian Moreno",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "01:13:31"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Juan Harries",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "01:14:19"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Diana Alexandra Morales Martinez",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:14:38"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Alonso Leal Fernández",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "01:14:45"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Ana María Zúñiga Martínez",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:14:48"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Benjamin Corvalan Poblete",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "01:14:52"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Josefina Carvallo Barros",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "01:14:57"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Juan Carlos Soto Osses",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "01:15:01"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "René Eduardo Vásquez Manosalva",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "01:15:03"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Emily Acevedo San Martin",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:15:03"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Macarena Barros Perez",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "01:15:11"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Carlos Matias Gonzalez Vasquez",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "01:15:13"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Matilde San Martin Beroiza",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:15:13"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Diego Vera Pizarro",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "01:15:17"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Miguel Mayorga Ahumada",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "01:15:28"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Gonzalo Valenzuela Olivares",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "01:15:48"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Marly Cardenas Ffarias",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "01:15:51"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Gonzalo Estevez",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "01:15:53"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Gabriel Heinrich",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "01:15:54"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Rodrigo Soto Urenda",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "01:15:58"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Nicolás Sebastián Venegas Riquelme",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "01:16:00"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Daniela Martínez",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:16:01"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Dario Rojas Anavalon",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 60-69",
+   "time": "01:16:14"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Augusto Arias",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "01:16:17"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Andres Cisterna",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "01:16:23"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Jose Ignacio Rodriguez Ortiz",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "01:16:24"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Fernanda Menchaca Weinert",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:16:39"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Nicolas Ignacio Sandoval Guajardo",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "01:16:43"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Priscila Lambach Ferreira Da Costa",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:16:44"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Paula Sánchez Quiroz",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "01:16:46"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Vittorio Dossi",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "01:16:53"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Simonvalentina Roa Soto",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:17:13"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Macarena Sobino S",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:17:25"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Camila Guerrero Cerón",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:17:48"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Brian Kramer Richelmi",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "01:17:48"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Melisa González",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:18:05"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Camila Jara",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "01:18:09"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Cristobal Saieg Zahr",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "01:18:23"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Javiera Steffens",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:18:24"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Rodrigo Antonio Arce Arce",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "01:18:36"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Carolina Solis",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:18:37"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Pascal Mancilla González",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 14-17",
+   "time": "01:18:43"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Alex Padilla",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "01:19:10"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Renata Francesca Brunello Costa",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "01:19:11"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Heber Navarro",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "01:19:26"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Stefanie Arismendi Sainz De La Peña",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:20:43"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Ilan Gutierrez Salgado",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "01:20:44"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Mathias Eggers",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "01:20:58"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Patricia Sepúlveda Figueroa",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:21:34"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Patricia Stange Flores",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:21:49"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Gaston Emilio Ananias Ananias",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "01:21:52"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Benjamín Illanes",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "01:22:01"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Daniel Olivares Aguilera",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "01:22:07"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Valentinavalentina Felmer Lnd",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "F 30-39",
+   "time": "01:22:09"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Francisco Manieu Vega",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "01:22:09"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Francisco Silva Vera",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "01:22:14"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Catalina Peña Pascual",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:22:22"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Fernanda Osses Tiznado",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:23:03"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Juan Horacio Barrientos Aguilar",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "01:23:04"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Karina Robert",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:23:05"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Francisco Rodríguez",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 60-69",
+   "time": "01:23:08"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Carolina Gomez",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:23:58"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Ignacia Arteaga",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:23:59"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Christian Opazo Provoste",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "01:24:05"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Yarela Miranda",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:24:06"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Viviana Ortiz Bernal",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:24:13"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Jorge Villarroel Moreno",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "01:24:15"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Jenny Fredes Rivera",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:24:16"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Mauricio Videla",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "01:24:21"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Jonathan Vargas",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "01:24:23"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Claudia Victoria Ignacia Ojeda Alegría",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "01:25:16"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Sebastian Valdes",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "01:25:17"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Adriana Cruces",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:25:37"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Yulianna Villa",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "01:26:05"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Andrés Sebastián Sotomayor Morales",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "01:26:13"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Maria Jose Olivares Farias",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:26:33"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Paola Soto Ubilla",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "01:26:37"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Andrea Valdivia Ojeda",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:26:37"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Miguel Manriquez",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "01:26:38"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Carolina Inostroza",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:26:42"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Montserrat Asencio Subiabre",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:26:45"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Margarita Calfupan",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "01:27:03"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Estefanía Vergara Díaz",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:27:04"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Camila Paredes Venegas",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:27:05"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Elsa Garrido",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "01:27:10"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Cristobal Azocar Bizama",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "01:27:21"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Amalia Braithwaite",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:27:21"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Carla Paredes Gyllen",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:27:25"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Andrea Saavedra Quezada",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:27:38"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Carolina Monsalvez Lobos",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:27:43"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Luciano Concha Garrido",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "01:27:45"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Danisa Aylen Garcia",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:27:54"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Bárbara Saldivia Araya",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:27:55"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Maria Raventos",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:28:07"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Amaya Palacios Medeiros",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "01:28:11"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Claudia Mendoza Garcia",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:28:28"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Rafaela Harries",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 14-17",
+   "time": "01:28:50"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Alexia Tapia Hernández",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:29:00"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Paulina Moreno",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:29:08"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Camila Andrea Anabalón Álvarez",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "01:29:12"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Evelyn Makarena Huequeman Jaramillo",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:29:12"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Nicolas Hernandez",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "01:29:33"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Vivian Gutiérrez",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:29:43"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Jovita Iris Pailla Yañez",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 60-69",
+   "time": "01:29:52"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Claudia Gonzalez Pastén",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:30:16"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Claudia Zavatti",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:30:23"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "María Elena Ávalos Leyton",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:30:57"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Claudia Romero Adriazola",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "01:31:11"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Jose Patricio Arias Hermosilla",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "01:31:16"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Barbara Smith Klein",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "01:31:22"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Maureen Wahl",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:31:47"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "María Jose Oyarzun Álvarez",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:32:10"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Katherine Maldonado",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:32:16"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Giselle Arlet Eschmann Gacitúa",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "01:32:40"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Javiera Opazo Rojas",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:32:43"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Yessica Rosales",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:33:08"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Jeremías Concha Ramírez",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 60-69",
+   "time": "01:33:33"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Paulina Droguett Keim",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:33:38"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Catalina Soto Antillanca",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "01:33:40"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "María Antonieta Guerrero Agero",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:34:29"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Gladys Sanchez",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "01:34:31"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Valentina Oñate Soloaga",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "01:34:46"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Alicia Rojas Rojas",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 60-69",
+   "time": "01:34:48"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Loreto Freund",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "01:34:56"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Fernanda Garrido Ulloa",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:35:10"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Catalina Coppelli",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "01:35:12"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Joaquin Segovia Montealegre",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 60-69",
+   "time": "01:35:12"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Maria Alejandra Mardones Molina",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:35:15"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Carolina Vanessa Calisto Delgado",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "01:35:29"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Claudia Morales Aguila",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:35:40"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Viviana Freire",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:35:54"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Angela Bustos",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "01:35:55"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Andrés Gavilan",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "01:36:35"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Alin Estefo Eterovic",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:36:35"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Jorgue Figueroa Capelli",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 60-69",
+   "time": "01:36:40"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Gloria Alejandra Barrientos Walbrug",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:36:47"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Veronica Saez",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:36:57"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Elia Moron",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 60-69",
+   "time": "01:37:12"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Fernando Alfredo Campos Ribas Ferreira",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 60-69",
+   "time": "01:37:16"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Claudia Carmona Castro",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:37:39"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Pamela Dominguez Gonzalez",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:38:28"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Claudia Andrea Paineñanco Mondaca",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:38:38"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Judith Arce Cabrera",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "01:38:39"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Luis Echeverria",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "01:39:09"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Karina Castro Cortés",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:40:29"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Ornella Gaggiotti",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "01:41:14"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Karina Valeska Soto Gallardo",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:41:30"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Pamela Villena Rodríguez",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:41:40"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Laura Villanueva Ancao",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "01:41:43"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Gustavo Aliro Nuñez Herrera",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 60-69",
+   "time": "01:42:02"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "José Luis Droguett",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 60-69",
+   "time": "01:42:19"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Raul Gustavo Gaggiotti",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 60-69",
+   "time": "01:42:39"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Nicolás Errazuriz Salinas",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "01:43:13"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "María José Biancani González",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "01:43:14"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Ramiro Wiemberg Díaz",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "01:43:15"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Giglia Lancellotti González",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 60-69",
+   "time": "01:43:31"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Paola Bustos",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:43:56"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "María José Birke",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:44:13"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Carla Amelia Vanelli Alarcón",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "01:45:13"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Claudia Salinas",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "01:45:32"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Andrea Fuentes",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:45:41"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Isabel Castro",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:45:56"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Alec Guzman Olguin",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "01:48:05"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Paloma Lucero Cabello",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "01:48:05"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Sofia Rivas",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:50:15"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Martina Ruiz",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "01:50:32"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Natalia Lorca Duque",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:50:41"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Marjorie Cano Peña",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:51:00"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Juan Bautist Fuentes",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 70+",
+   "time": "01:52:28"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Isidora Belen Navarrete Arcos",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "01:52:41"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Ángeles Zabala",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "01:54:55"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Andrea Paola Riquelme Peña",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "01:56:23"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Bruno Gaggiotti",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "01:57:25"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Carolina Meza",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:57:41"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Miryan Fabiana Azua",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "01:58:10"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Fanny Cecilia Barriga",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:58:10"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Joaquin Ignacio Delanoe Riquelme",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 14-17",
+   "time": "01:58:41"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Josefa Antonia Delanoe Riquelme",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "01:58:41"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Francisca Andrea Delanoe Riquelme",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "01:58:46"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Alejandro Contreras Figueroa",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "01:58:46"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Javiera Manqueo Cayuqueo",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "02:02:47"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "María Carrión",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "02:03:04"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Carlos Franco Ferreira Da Costa Filho",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 60-69",
+   "time": "02:03:58"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Esteban Subiabre",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 60-69",
+   "time": "02:06:19"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Beatriz Rodriguez",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 60-69",
+   "time": "02:08:49"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Loreto Chesta",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "02:09:07"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Marcela Teresa Perez",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 60-69",
+   "time": "02:09:14"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Maria Luz Castro Gamero",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 60-69",
+   "time": "02:09:15"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Vicente Sanchez Cabrera",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "02:09:28"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Noemi Bahamondez",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "02:09:36"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Shydrath Olivares Vera",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "02:10:02"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "María José Errázuriz Biancani",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "02:28:36"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Daniela Trejos Lizama",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "03:37:33"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Catalina Gaete Barraza",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "03:37:33"
+  },
+  {
+   "course": "10K Rio Fuy",
+   "name": "Karoll Farias Muñoz",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "04:10:38"
+  },
+  {
+   "course": "6K",
+   "name": "Maicol Campos Mancilla",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M GRL 6K",
+   "time": "00:34:09"
+  },
+  {
+   "course": "6K",
+   "name": "Leon Scotti Contreras",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M GRL 6K",
+   "time": "00:34:17"
+  },
+  {
+   "course": "6K",
+   "name": "Eugenia Reyes",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F GRL 6K",
+   "time": "00:38:33"
+  },
+  {
+   "course": "6K",
+   "name": "Fany Gonzalez Gonzalez",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F GRL 6K",
+   "time": "00:39:12"
+  },
+  {
+   "course": "6K",
+   "name": "Martin Ignacio Anguita Pinilla",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M GRL 6K",
+   "time": "00:39:43"
+  },
+  {
+   "course": "6K",
+   "name": "Guillermo Sanchez",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "00:39:48"
+  },
+  {
+   "course": "6K",
+   "name": "Bárbara Nicole Valderrama Retamal",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F GRL 6K",
+   "time": "00:44:04"
+  },
+  {
+   "course": "6K",
+   "name": "Pablo Andres Paleo Sancristoful",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "00:44:09"
+  },
+  {
+   "course": "6K",
+   "name": "Carlos Valenzuela Valenzuela",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "00:44:35"
+  },
+  {
+   "course": "6K",
+   "name": "Cristian Cañas Sunnah",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "00:45:03"
+  },
+  {
+   "course": "6K",
+   "name": "Federico Pohl",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 10-13",
+   "time": "00:45:30"
+  },
+  {
+   "course": "6K",
+   "name": "Alvaro San Martín Villegasval",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 10-13",
+   "time": "00:45:45"
+  },
+  {
+   "course": "6K",
+   "name": "Marcela Fuentes",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "00:45:49"
+  },
+  {
+   "course": "6K",
+   "name": "Fiorella Campos Diez Canseco",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "00:45:52"
+  },
+  {
+   "course": "6K",
+   "name": "Katalina Aneley Mondaca Tenorio",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 10-13",
+   "time": "00:45:59"
+  },
+  {
+   "course": "6K",
+   "name": "Martina Conde",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 10-13",
+   "time": "00:46:43"
+  },
+  {
+   "course": "6K",
+   "name": "Wilma Hernández Fonseca",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "00:47:00"
+  },
+  {
+   "course": "6K",
+   "name": "Charlot Guzmán Coll",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "00:47:55"
+  },
+  {
+   "course": "6K",
+   "name": "Priscila Figueroa Barria",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "00:47:55"
+  },
+  {
+   "course": "6K",
+   "name": "Eric Kruuse Crauchuk",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "00:48:24"
+  },
+  {
+   "course": "6K",
+   "name": "Pablo Campos Lizama",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "00:48:32"
+  },
+  {
+   "course": "6K",
+   "name": "Rodrigo Bustos Aracena",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "00:49:02"
+  },
+  {
+   "course": "6K",
+   "name": "Moira Constanza Campos Torres",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "00:49:06"
+  },
+  {
+   "course": "6K",
+   "name": "Guadalupe Carvallo",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 14-17",
+   "time": "00:49:19"
+  },
+  {
+   "course": "6K",
+   "name": "Francisca Victoria Castillo Olivares",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "00:49:39"
+  },
+  {
+   "course": "6K",
+   "name": "Fernando Ariel Fuentes",
+   "country": "ARG",
+   "sex": "M",
+   "ageCategory": "M 40-49",
+   "time": "00:49:41"
+  },
+  {
+   "course": "6K",
+   "name": "Leslie Andrea Sánchez Gomez",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "00:49:58"
+  },
+  {
+   "course": "6K",
+   "name": "Norma Ines Quevedo",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 60-69",
+   "time": "00:50:00"
+  },
+  {
+   "course": "6K",
+   "name": "Ruth Jimenez",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "00:50:50"
+  },
+  {
+   "course": "6K",
+   "name": "Paskal Guzmán Coll",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "00:51:26"
+  },
+  {
+   "course": "6K",
+   "name": "Marisol Rios Garces",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 60-69",
+   "time": "00:51:45"
+  },
+  {
+   "course": "6K",
+   "name": "Paulina Adriana Plaza Valdivia",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "00:51:50"
+  },
+  {
+   "course": "6K",
+   "name": "Frida Uriol",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "00:52:10"
+  },
+  {
+   "course": "6K",
+   "name": "Belly Vargas Fica",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "00:52:11"
+  },
+  {
+   "course": "6K",
+   "name": "Amanda Bambaren",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "00:52:14"
+  },
+  {
+   "course": "6K",
+   "name": "Eduviges Anabel Poblete Manquehual",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "00:52:51"
+  },
+  {
+   "course": "6K",
+   "name": "Ignacio Niechi Gaete",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "00:53:02"
+  },
+  {
+   "course": "6K",
+   "name": "Isidora Olavarria",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "00:53:18"
+  },
+  {
+   "course": "6K",
+   "name": "Claudia Daniela Rivas Muller",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "00:54:15"
+  },
+  {
+   "course": "6K",
+   "name": "Cristobal Andres Lama Arriagada",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "00:54:15"
+  },
+  {
+   "course": "6K",
+   "name": "Javiera Ignacia Venegas Berger",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "00:54:26"
+  },
+  {
+   "course": "6K",
+   "name": "Natalia Lamothe",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "00:54:31"
+  },
+  {
+   "course": "6K",
+   "name": "Gabriela Muñoz",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 10-13",
+   "time": "00:54:43"
+  },
+  {
+   "course": "6K",
+   "name": "Camila Grob",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "00:55:00"
+  },
+  {
+   "course": "6K",
+   "name": "Mauricio Arturo Elgueta Muñoz",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "00:55:43"
+  },
+  {
+   "course": "6K",
+   "name": "Franco Wiemberg Diaz",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 18-29",
+   "time": "00:55:50"
+  },
+  {
+   "course": "6K",
+   "name": "Isabel Schild Wenzel",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "00:56:25"
+  },
+  {
+   "course": "6K",
+   "name": "Macarena Ferrari",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "00:56:28"
+  },
+  {
+   "course": "6K",
+   "name": "Kathia Zúñiga Bustos",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "00:56:35"
+  },
+  {
+   "course": "6K",
+   "name": "Fernanda Valenzuela Ortega",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 14-17",
+   "time": "00:57:16"
+  },
+  {
+   "course": "6K",
+   "name": "Paola Caprile",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "00:57:40"
+  },
+  {
+   "course": "6K",
+   "name": "Marcela Martinez Miranda",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "00:57:40"
+  },
+  {
+   "course": "6K",
+   "name": "Debora Ignacia Guarda Barría",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "00:58:48"
+  },
+  {
+   "course": "6K",
+   "name": "Patricia Alejandra Berrocal Sánchez",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "00:59:07"
+  },
+  {
+   "course": "6K",
+   "name": "Karina Cortés",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "00:59:22"
+  },
+  {
+   "course": "6K",
+   "name": "Alondra Rosas",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 10-13",
+   "time": "01:00:11"
+  },
+  {
+   "course": "6K",
+   "name": "Daniela Diaz Barros",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "01:00:21"
+  },
+  {
+   "course": "6K",
+   "name": "Andrea Berenguela Guzman",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:01:00"
+  },
+  {
+   "course": "6K",
+   "name": "Wynifred Fuentes",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:01:36"
+  },
+  {
+   "course": "6K",
+   "name": "Camila San Martín Sandoval",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:02:05"
+  },
+  {
+   "course": "6K",
+   "name": "Jacqueline Araya Vargas",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "01:02:08"
+  },
+  {
+   "course": "6K",
+   "name": "Julieta Mena",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 14-17",
+   "time": "01:02:13"
+  },
+  {
+   "course": "6K",
+   "name": "Eleanor Cordero",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:02:54"
+  },
+  {
+   "course": "6K",
+   "name": "Catalina Inostroza",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "01:02:56"
+  },
+  {
+   "course": "6K",
+   "name": "Yasna Villalon Aedo",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "01:03:25"
+  },
+  {
+   "course": "6K",
+   "name": "Elizabeth Osses Fernandez",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "01:03:43"
+  },
+  {
+   "course": "6K",
+   "name": "Santiago Alberto Jara Ubilla",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 14-17",
+   "time": "01:03:46"
+  },
+  {
+   "course": "6K",
+   "name": "Maria Carolina Fuentes Meza",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:04:12"
+  },
+  {
+   "course": "6K",
+   "name": "Valentina Pardo Fredes",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:04:18"
+  },
+  {
+   "course": "6K",
+   "name": "Claudia Opazo",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:05:31"
+  },
+  {
+   "course": "6K",
+   "name": "Joans Morales",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "01:05:32"
+  },
+  {
+   "course": "6K",
+   "name": "José Tomás Arriagada Benítez",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 30-39",
+   "time": "01:05:44"
+  },
+  {
+   "course": "6K",
+   "name": "Braulio Acuña",
+   "country": "CHI",
+   "sex": "M",
+   "ageCategory": "M 50-59",
+   "time": "01:06:33"
+  },
+  {
+   "course": "6K",
+   "name": "Melania Hernandez",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:07:06"
+  },
+  {
+   "course": "6K",
+   "name": "Paulina Quintero Guerra",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:07:10"
+  },
+  {
+   "course": "6K",
+   "name": "Josselin Oñate Henriquez",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:07:23"
+  },
+  {
+   "course": "6K",
+   "name": "Nohelia Valenzuela",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:07:23"
+  },
+  {
+   "course": "6K",
+   "name": "Josefa Muñoz",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 10-13",
+   "time": "01:07:25"
+  },
+  {
+   "course": "6K",
+   "name": "Nadia Ivana Felicevich",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 60-69",
+   "time": "01:08:28"
+  },
+  {
+   "course": "6K",
+   "name": "Verónica Castellón Zirpel",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "01:08:30"
+  },
+  {
+   "course": "6K",
+   "name": "Jenny Chahuan Jadue",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "01:08:42"
+  },
+  {
+   "course": "6K",
+   "name": "Beatriz Elena Restrepo Pino",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "01:08:43"
+  },
+  {
+   "course": "6K",
+   "name": "Natalia Andrea Ancao Obreque",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "01:11:30"
+  },
+  {
+   "course": "6K",
+   "name": "Claudia Diaz Sariego",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "01:11:33"
+  },
+  {
+   "course": "6K",
+   "name": "Paulina Vera Alfaro",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:11:57"
+  },
+  {
+   "course": "6K",
+   "name": "Sandra Cecil Echavarri",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 60-69",
+   "time": "01:12:11"
+  },
+  {
+   "course": "6K",
+   "name": "Vivian Heinsohn",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:13:48"
+  },
+  {
+   "course": "6K",
+   "name": "Irene Guerrero Nuñez",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "01:16:01"
+  },
+  {
+   "course": "6K",
+   "name": "Pia Consuelo Ubilla Rubio",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 40-49",
+   "time": "01:17:17"
+  },
+  {
+   "course": "6K",
+   "name": "Giovanna Acosta",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:18:29"
+  },
+  {
+   "course": "6K",
+   "name": "Patricia Arredondo",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 60-69",
+   "time": "01:23:10"
+  },
+  {
+   "course": "6K",
+   "name": "Magaly Escobar",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 50-59",
+   "time": "01:23:10"
+  },
+  {
+   "course": "6K",
+   "name": "Valeria Jaramillo Restrepo",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "01:27:31"
+  },
+  {
+   "course": "6K",
+   "name": "Emilia Celis Chahuan",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 18-29",
+   "time": "01:27:32"
+  },
+  {
+   "course": "6K",
+   "name": "Elsa Veliz",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 60-69",
+   "time": "01:28:15"
+  },
+  {
+   "course": "6K",
+   "name": "Patricia Ulloa Salazar",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 60-69",
+   "time": "01:29:56"
+  },
+  {
+   "course": "6K",
+   "name": "María Fernanda Beaudout Villena",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:36:42"
+  },
+  {
+   "course": "6K",
+   "name": "Javiera Ignacia Beaudout Villena",
+   "country": "CHI",
+   "sex": "F",
+   "ageCategory": "F 30-39",
+   "time": "01:36:57"
+  },
+  {
+   "course": "6K",
+   "name": "Vivian Noemi Pelz",
+   "country": "ARG",
+   "sex": "F",
+   "ageCategory": "F 60-69",
+   "time": "01:52:28"
+  }
+ ]
+}
