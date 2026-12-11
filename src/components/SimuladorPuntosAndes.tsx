@@ -6,8 +6,16 @@ import { calculatePuntosAndesScore } from '../utils/calculoRendimiento';
 import { calcularRAP } from '../utils/calculoRAP';
 import { parseGPX, formatSecondsHMS } from '../app/simulador-carrera/utils/gpxParser';
 
-const NumberInput = ({ label, value, max, onChange, step = 1, min = 0 }: any) => {
-  const displayValue = isNaN(value) ? '' : value;
+const NumberInput = ({ label, value, max, onChange, step = 1, min = 0, placeholder = '0', readOnly = false, className }: any) => {
+  const [text, setText] = useState<string>(isNaN(value) ? '' : String(value));
+  const isFocusedRef = useRef(false);
+
+  useEffect(() => {
+    if (!isFocusedRef.current) {
+      setText(isNaN(value) ? '' : String(value));
+    }
+  }, [value]);
+
   return (
     <div className="flex flex-col">
       <label className="text-[9px] font-bold text-stone-500 uppercase mb-1 leading-tight min-h-[24px] flex items-end" title={label}>{label}</label>
@@ -16,9 +24,23 @@ const NumberInput = ({ label, value, max, onChange, step = 1, min = 0 }: any) =>
         min={min}
         max={max}
         step={step}
-        value={displayValue}
-        onChange={(e) => onChange(parseFloat(e.target.value))}
-        className="w-full bg-white border border-stone-300 rounded-md px-2 py-1.5 text-stone-800 text-sm font-mono focus:outline-none focus:border-[#10A49B] focus:ring-1 focus:ring-[#10A49B] shadow-sm transition-colors text-center"
+        value={text}
+        placeholder={placeholder}
+        readOnly={readOnly}
+        onFocus={() => {
+          if (!readOnly) isFocusedRef.current = true;
+        }}
+        onBlur={() => {
+          isFocusedRef.current = false;
+          setText(isNaN(value) ? '' : String(value));
+        }}
+        onChange={(e) => {
+          if (readOnly) return;
+          const raw = e.target.value;
+          setText(raw);
+          onChange(raw === '' ? NaN : parseFloat(raw));
+        }}
+        className={className || "w-full bg-white border border-stone-300 rounded-md px-2 py-1.5 text-stone-800 text-sm font-mono focus:outline-none focus:border-[#10A49B] focus:ring-1 focus:ring-[#10A49B] shadow-sm transition-colors text-center"}
       />
     </div>
   );
@@ -216,7 +238,7 @@ export default function SimuladorMTR() {
     };
   }, []);
 
-  const safeDistance = isNaN(distance) || distance <= 0 ? 0.01 : distance;
+  const safeDistance = isNaN(distance) || distance <= 0 ? 0 : distance;
   const safeDPlus = isNaN(dPlus) ? 0 : dPlus;
   const safeDMinus = isNaN(dMinus) ? 0 : dMinus;
   const safeHours = isNaN(hours) ? 0 : hours;
@@ -267,7 +289,7 @@ export default function SimuladorMTR() {
   };
 
   const handleTargetScore = (targetScore: number) => {
-    if (isNaN(targetScore) || targetScore <= 0 || targetScore > 1000) return;
+    if (isNaN(targetScore) || targetScore <= 0 || targetScore > 1000 || safeDistance <= 0) return;
     const kmE = safeDistance + (safeDPlus / 100) + (safeDMinus / 200);
     const gradient = (safeDPlus / (safeDistance * 10));
 
@@ -532,45 +554,36 @@ export default function SimuladorMTR() {
                 )}
 
                 <div className="grid grid-cols-3 gap-3">
-                  <div className="flex flex-col">
-                    <label className="text-[9px] font-bold text-stone-500 uppercase mb-1 leading-tight min-h-[24px] flex items-end">Dist (km)</label>
-                    <input
-                      type="number"
-                      min="0"
-                      max="300"
-                      step="0.1"
-                      value={isNaN(distance) ? '' : distance}
-                      onChange={(e) => { if (dataMode === 'manual') setDistance(parseFloat(e.target.value) || 0); }}
-                      readOnly={dataMode === 'file'}
-                      className={`w-full border rounded-md px-2 py-1.5 text-sm font-mono focus:outline-none focus:border-[#10A49B] focus:ring-1 focus:ring-[#10A49B] shadow-sm transition-colors text-center ${dataMode === 'file' ? 'bg-stone-50 border-stone-200 text-stone-500' : 'bg-white border-stone-300 text-stone-800'}`}
-                    />
-                  </div>
-                  <div className="flex flex-col">
-                    <label className="text-[9px] font-bold text-stone-500 uppercase mb-1 leading-tight min-h-[24px] flex items-end">D+ (m)</label>
-                    <input
-                      type="number"
-                      min="0"
-                      max="20000"
-                      step="100"
-                      value={isNaN(dPlus) ? '' : dPlus}
-                      onChange={(e) => { if (dataMode === 'manual') setDPlus(parseFloat(e.target.value) || 0); }}
-                      readOnly={dataMode === 'file'}
-                      className={`w-full border rounded-md px-2 py-1.5 text-sm font-mono focus:outline-none focus:border-[#10A49B] focus:ring-1 focus:ring-[#10A49B] shadow-sm transition-colors text-center ${dataMode === 'file' ? 'bg-stone-50 border-stone-200 text-stone-500' : 'bg-white border-stone-300 text-stone-800'}`}
-                    />
-                  </div>
-                  <div className="flex flex-col">
-                    <label className="text-[9px] font-bold text-stone-500 uppercase mb-1 leading-tight min-h-[24px] flex items-end">D- (m)</label>
-                    <input
-                      type="number"
-                      min="0"
-                      max="20000"
-                      step="100"
-                      value={isNaN(dMinus) ? '' : dMinus}
-                      onChange={(e) => { if (dataMode === 'manual') setDMinus(parseFloat(e.target.value) || 0); }}
-                      readOnly={dataMode === 'file'}
-                      className={`w-full border rounded-md px-2 py-1.5 text-sm font-mono focus:outline-none focus:border-[#10A49B] focus:ring-1 focus:ring-[#10A49B] shadow-sm transition-colors text-center ${dataMode === 'file' ? 'bg-stone-50 border-stone-200 text-stone-500' : 'bg-white border-stone-300 text-stone-800'}`}
-                    />
-                  </div>
+                  <NumberInput
+                    label="Dist (km)"
+                    value={distance}
+                    min={0}
+                    max={300}
+                    step={0.1}
+                    readOnly={dataMode === 'file'}
+                    onChange={(val: number) => { if (dataMode === 'manual') setDistance(val); }}
+                    className={`w-full border rounded-md px-2 py-1.5 text-sm font-mono focus:outline-none focus:border-[#10A49B] focus:ring-1 focus:ring-[#10A49B] shadow-sm transition-colors text-center ${dataMode === 'file' ? 'bg-stone-50 border-stone-200 text-stone-500' : 'bg-white border-stone-300 text-stone-800'}`}
+                  />
+                  <NumberInput
+                    label="D+ (m)"
+                    value={dPlus}
+                    min={0}
+                    max={20000}
+                    step={100}
+                    readOnly={dataMode === 'file'}
+                    onChange={(val: number) => { if (dataMode === 'manual') setDPlus(val); }}
+                    className={`w-full border rounded-md px-2 py-1.5 text-sm font-mono focus:outline-none focus:border-[#10A49B] focus:ring-1 focus:ring-[#10A49B] shadow-sm transition-colors text-center ${dataMode === 'file' ? 'bg-stone-50 border-stone-200 text-stone-500' : 'bg-white border-stone-300 text-stone-800'}`}
+                  />
+                  <NumberInput
+                    label="D- (m)"
+                    value={dMinus}
+                    min={0}
+                    max={20000}
+                    step={100}
+                    readOnly={dataMode === 'file'}
+                    onChange={(val: number) => { if (dataMode === 'manual') setDMinus(val); }}
+                    className={`w-full border rounded-md px-2 py-1.5 text-sm font-mono focus:outline-none focus:border-[#10A49B] focus:ring-1 focus:ring-[#10A49B] shadow-sm transition-colors text-center ${dataMode === 'file' ? 'bg-stone-50 border-stone-200 text-stone-500' : 'bg-white border-stone-300 text-stone-800'}`}
+                  />
                 </div>
 
                 {/* Gradient Graph */}
@@ -815,9 +828,9 @@ export default function SimuladorMTR() {
                     <div style={{ fontSize: '10px', fontWeight: 900, color: '#a8a29e', textTransform: 'uppercase', letterSpacing: '1px', marginBottom: '10px', borderBottom: '1px solid #f5f5f4', paddingBottom: '6px' }}>Detalles del Recorrido</div>
                     <div style={{ gridTemplateColumns: 'repeat(3, 1fr)', display: 'grid', gap: '10px' }}>
                       {[
-                        { v: `${distance}km`, l: 'Distancia' },
-                        { v: `${dPlus}m`, l: 'D+' },
-                        { v: `${dMinus}m`, l: 'D-' },
+                        { v: `${safeDistance}km`, l: 'Distancia' },
+                        { v: `${safeDPlus}m`, l: 'D+' },
+                        { v: `${safeDMinus}m`, l: 'D-' },
                       ].map((m, i) => (
                         <div key={i} style={{ textAlign: 'center' }}>
                           <div style={{ fontSize: '16px', fontWeight: 900, color: '#1c1917' }}>{m.v}</div>
@@ -864,7 +877,7 @@ export default function SimuladorMTR() {
                     <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '20px' }}>
                       <div style={{ textAlign: 'center' }}>
                         <div style={{ fontSize: '10px', color: '#9ca3af', textTransform: 'uppercase' }}>Distancia</div>
-                        <div style={{ fontSize: '24px', fontWeight: 900 }}>{distance}km</div>
+                        <div style={{ fontSize: '24px', fontWeight: 900 }}>{safeDistance}km</div>
                       </div>
                       <div style={{ textAlign: 'center' }}>
                         <div style={{ fontSize: '10px', color: '#9ca3af', textTransform: 'uppercase' }}>Tiempo</div>
@@ -906,7 +919,7 @@ export default function SimuladorMTR() {
                     <div style={{ flex: 1, display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '15px' }}>
                       <div style={{ background: 'white', padding: '10px', borderRadius: '8px', border: '1px solid #e7e5e4' }}>
                         <div style={{ fontSize: '8px', color: '#a8a29e', textTransform: 'uppercase' }}>Recorrido</div>
-                        <div style={{ fontSize: '14px', fontWeight: 900 }}>{distance}km / {dPlus}m D+</div>
+                        <div style={{ fontSize: '14px', fontWeight: 900 }}>{safeDistance}km / {safeDPlus}m D+</div>
                       </div>
                       <div style={{ background: 'white', padding: '10px', borderRadius: '8px', border: '1px solid #e7e5e4' }}>
                         <div style={{ fontSize: '8px', color: '#a8a29e', textTransform: 'uppercase' }}>Tiempo Total</div>
