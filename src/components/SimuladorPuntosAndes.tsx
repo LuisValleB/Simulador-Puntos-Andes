@@ -4,7 +4,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import html2canvas from 'html2canvas';
 import { calculatePuntosAndesScore } from '../utils/calculoRendimiento';
 import { calcularRAP } from '../utils/calculoRAP';
-import { parseGPX } from '../app/simulador-carrera/utils/gpxParser';
+import { parseGPX, formatSecondsHMS } from '../app/simulador-carrera/utils/gpxParser';
 
 const NumberInput = ({ label, value, max, onChange, step = 1, min = 0 }: any) => {
   const displayValue = isNaN(value) ? '' : value;
@@ -111,6 +111,12 @@ export default function SimuladorMTR() {
   const [gpxFileName, setGpxFileName] = useState<string | null>(null);
   const [loadingGpx, setLoadingGpx] = useState(false);
   const [gpxError, setGpxError] = useState<string | null>(null);
+  const [gpxHasTime, setGpxHasTime] = useState<boolean | null>(null);
+  const [gpxMovingSeconds, setGpxMovingSeconds] = useState<number | null>(null);
+  const [gpxAvgHeartRate, setGpxAvgHeartRate] = useState<number | null>(null);
+  const [gpxAvgTemp, setGpxAvgTemp] = useState<number | null>(null);
+  const [timeAutoFilled, setTimeAutoFilled] = useState<boolean>(false);
+  const fileInputRef = useRef<HTMLInputElement>(null);
 
   const handleFileUpload = (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
@@ -122,20 +128,66 @@ export default function SimuladorMTR() {
       try {
         const content = ev.target?.result as string;
         const data = parseGPX(content);
-        setDistance(parseFloat(data.totalDistance.toFixed(1)));
+        setDistance(data.totalDistance);
         setDPlus(Math.round(data.dPlus));
         setDMinus(Math.round(data.dMinus));
-        if (data.altitudeAvg > 0) {
-          setMeanAltitude(Math.round(data.altitudeAvg));
-        }
+        setMeanAltitude(data.altitudeAvg > 0 ? Math.round(data.altitudeAvg) : 0);
         setGpxFileName(file.name);
+        setGpxAvgHeartRate(data.avgHeartRate);
+        setGpxAvgTemp(data.avgTemp);
+
+        if (data.hasTime && data.elapsedSeconds !== null) {
+          const h = Math.floor(data.elapsedSeconds / 3600);
+          const m = Math.floor((data.elapsedSeconds % 3600) / 60);
+          const s = data.elapsedSeconds % 60;
+          setHours(h);
+          setMinutes(m);
+          setSeconds(s);
+          setGpxHasTime(true);
+          setGpxMovingSeconds(data.movingSeconds);
+          setTimeAutoFilled(true);
+        } else {
+          setGpxHasTime(false);
+          setGpxMovingSeconds(null);
+          if (timeAutoFilled) {
+            setHours(NaN);
+            setMinutes(NaN);
+            setSeconds(NaN);
+            setTimeAutoFilled(false);
+          }
+        }
       } catch (err: any) {
         setGpxError(err.message || 'Error al leer el archivo GPX/KML');
       } finally {
         setLoadingGpx(false);
+        if (fileInputRef.current) {
+          fileInputRef.current.value = '';
+        }
       }
     };
     reader.readAsText(file);
+  };
+
+  const handleRemoveFile = () => {
+    setGpxFileName(null);
+    setGpxError(null);
+    setDistance(37.91);
+    setDPlus(2065);
+    setDMinus(2065);
+    setMeanAltitude(0);
+    setGpxHasTime(null);
+    setGpxMovingSeconds(null);
+    setGpxAvgHeartRate(null);
+    setGpxAvgTemp(null);
+    if (timeAutoFilled) {
+      setHours(NaN);
+      setMinutes(NaN);
+      setSeconds(NaN);
+      setTimeAutoFilled(false);
+    }
+    if (fileInputRef.current) {
+      fileInputRef.current.value = '';
+    }
   };
 
   // Export states
@@ -415,13 +467,7 @@ export default function SimuladorMTR() {
                     {gpxFileName && (
                       <button
                         type="button"
-                        onClick={() => {
-                          setGpxFileName(null);
-                          setDistance(37.91);
-                          setDPlus(2065);
-                          setDMinus(2065);
-                          setMeanAltitude(0);
-                        }}
+                        onClick={handleRemoveFile}
                         className="text-[9px] text-red-500 hover:underline font-bold"
                       >
                         Quitar archivo
@@ -443,11 +489,35 @@ export default function SimuladorMTR() {
                         {gpxFileName ? gpxFileName : 'Subir archivo GPX o KML'}
                       </span>
                       <span className="text-[9px] text-stone-400 block">
-                        {gpxFileName ? 'Altimetría y desniveles cargados' : 'Extrae distancia, D+, D- y altitud media'}
+                        {gpxFileName
+                          ? (gpxHasTime ? 'Altimetría, desniveles y tiempo cargados' : 'Altimetría y desniveles cargados')
+                          : 'Extrae distancia, D+, D-, tiempo y altitud media'}
                       </span>
                     </div>
-                    <input type="file" accept=".gpx,.kml,application/gpx+xml,application/vnd.google-earth.kml+xml,application/xml,text/xml" onChange={handleFileUpload} className="hidden" />
+                    <input ref={fileInputRef} type="file" accept=".gpx,.kml,application/gpx+xml,application/vnd.google-earth.kml+xml,application/xml,text/xml" onChange={handleFileUpload} className="hidden" />
                   </label>
+                  {gpxFileName && (gpxAvgHeartRate !== null || gpxAvgTemp !== null || gpxMovingSeconds !== null) && (
+                    <div className="flex flex-wrap items-center gap-x-3 gap-y-1 bg-stone-50 border border-stone-200 rounded-md px-2.5 py-1.5 text-[10px] text-stone-600">
+                      {gpxMovingSeconds !== null && (
+                        <span>
+                          <span className="font-bold text-stone-500 uppercase">En movimiento:</span>{' '}
+                          <span className="font-mono font-bold text-stone-800">{formatSecondsHMS(gpxMovingSeconds)}</span>
+                        </span>
+                      )}
+                      {gpxAvgHeartRate !== null && (
+                        <span>
+                          <span className="font-bold text-stone-500 uppercase">FC media:</span>{' '}
+                          <span className="font-mono font-bold text-stone-800">{gpxAvgHeartRate} ppm</span>
+                        </span>
+                      )}
+                      {gpxAvgTemp !== null && (
+                        <span>
+                          <span className="font-bold text-stone-500 uppercase">Temp. media:</span>{' '}
+                          <span className="font-mono font-bold text-stone-800">{gpxAvgTemp} °C</span>
+                        </span>
+                      )}
+                    </div>
+                  )}
                   {loadingGpx && <p className="text-[10px] font-bold text-[#10A49B] animate-pulse text-center">Procesando archivo...</p>}
                   {gpxError && <p className="text-[10px] font-bold text-red-500 bg-red-50 p-1.5 rounded border border-red-100 text-center">{gpxError}</p>}
                 </div>
@@ -547,6 +617,16 @@ export default function SimuladorMTR() {
                 <NumberInput label="Seg / km" value={displayPaceSec} max={59} onChange={(val: number) => handlePaceChange(displayPaceMin, val)} />
               </div>
             </div>
+            {gpxFileName && gpxHasTime === true && (
+              <p className="mt-2.5 text-[10px] font-semibold text-[#10A49B] bg-[#10A49B]/[0.06] border border-[#10A49B]/20 rounded-md px-2.5 py-1.5 text-center">
+                Tiempo leído del archivo{gpxMovingSeconds !== null ? ` · En movimiento: ${formatSecondsHMS(gpxMovingSeconds)}` : ''}
+              </p>
+            )}
+            {gpxFileName && gpxHasTime === false && (
+              <p className="mt-2.5 text-[10px] font-semibold text-amber-700 bg-amber-50 border border-amber-200 rounded-md px-2.5 py-1.5 text-center">
+                Este archivo no trae tiempos (es una ruta). Ingresa tu tiempo manualmente.
+              </p>
+            )}
           </div>
 
           {/* Condiciones Especiales */}
@@ -558,6 +638,11 @@ export default function SimuladorMTR() {
               <NumberInput label="Altitud Media (m)" value={meanAltitude} max={6000} step={50} onChange={setMeanAltitude} />
               <NumberInput label="Horas Noche" value={nightHours} max={100} step={0.5} onChange={setNightHours} />
             </div>
+            {gpxFileName && gpxAvgTemp !== null && (
+              <p className="mt-2 text-[10px] text-stone-600 bg-stone-50 border border-stone-200 rounded-md px-2.5 py-1.5">
+                Temperatura media del archivo: <span className="font-mono font-bold text-stone-800">{gpxAvgTemp} °C</span> (referencia para el factor Clima)
+              </p>
+            )}
 
             <details className="mt-3 group text-[10px]">
               <summary className="cursor-pointer font-bold text-[#10A49B] uppercase tracking-wider flex items-center gap-1 hover:text-[#0c8a82] transition-colors">
